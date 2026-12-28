@@ -2,9 +2,6 @@
 A free, AI-powered Vietnamese fan translation project by the Hoi Hoai Niem community, dedicated to preserving classic video games.
 # BASTARD!! — The Hollow Gods' Vessel
 ### 🌑 English & Vietnamese Translation Project | PlayStation (1996)
-<p align="center">
-  <img width="960" src="[https://github.com/user-attachments/assets/af4f318c-001c-4ae0-bc43-3228ab102bc3](https://ibb.co/wrM5YpRx)" alt="BASTARD!! Translation Project">
-</p>
 
 # BASTARD!! – The Hollow Gods' Vessel
 
