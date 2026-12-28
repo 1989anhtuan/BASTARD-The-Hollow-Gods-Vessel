@@ -1,6 +1,6 @@
 # BASTARD-The-Hollow-Gods-Vessel
 A free, AI-powered Vietnamese fan translation project by the Hoi Hoai Niem community, dedicated to preserving classic video games.
-# Game Name – Vietnamese Translation
+# BASTARD-The-Hollow-Gods-Vessel
 
 **AI-powered Vietnamese localization by Hoi Hoai Niem.**
 
