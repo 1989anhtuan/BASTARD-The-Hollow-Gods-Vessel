@@ -2,6 +2,7 @@
 A free, AI-powered Vietnamese fan translation project by the Hoi Hoai Niem community, dedicated to preserving classic video games.
 # BASTARD!! — The Hollow Gods' Vessel
 ### 🌑 English & Vietnamese Translation Project | PlayStation (1996)
+![Uploading image.png…]()
 
 > *When gods fall silent and darkness awakens, humanity's last hope may lie in the hands of its greatest destroyer.*
 
